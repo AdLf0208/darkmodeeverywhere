@@ -1,11 +1,11 @@
-# Package receipt — darkmodeeverywhere 0.1.0
+# Package receipt — darkmodeeverywhere 0.1.1
 
 | field | value |
 |---|---|
-| version | `0.1.0` |
+| version | `0.1.1` |
 | file | `darkmodeeverywhere.hmod` |
-| bytes | 5,855 |
-| sha256 | `474bf2aa627837aa4368c3eb569626044e53649bac7a3cf9d604ebe0669a7903` |
+| bytes | 11,169 |
+| sha256 | `450f22d1b7fa5dd373c15087d0b319355d9275c044be65a2365d7bb29270e8b9` |
 | source | this tag — the tree here is the source that produced the archive |
 | game | 26.3 |
 | horizon | `ee172b7b26ebc080a62d0914363e5e3c4de68c84` |
